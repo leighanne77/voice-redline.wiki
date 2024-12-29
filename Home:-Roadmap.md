@@ -1,4 +1,4 @@
-# Voice Redline Development Roadmap
+# Voice Redline Development Roadmap - https://github.com/leighanne77/voice-redline
 
 ## Phase 1: Authentication & Setup ✅
 - [x] Google Cloud Integration
